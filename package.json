@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "description": "https://pko.ch/",
   "engines": {
-    "node": "^20.9",
+    "node": "24.x",
     "pnpm": "^9.14"
   },
   "homepage": "https://github.com/pkoch/pko.ch#readme",
@@ -20,7 +20,7 @@
     "build": "git submodule update --init"
   },
   "devDependencies": {
-    "vercel": "^41.4.1"
+    "vercel": "^50.12.3"
   },
   "packageManager": "pnpm@9.15.1+sha256.9e534e70afef06374f6126b44bda5760947135ce16a30aef1010e965fb7e3e3e"
 }
